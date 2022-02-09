@@ -4,6 +4,6 @@ This behaviour can trigger false-positives for port scanning detection on some w
 
 ```
 "network": {
-    "webRtcDisallowPrivateAddresses": true // default false
+    "webrtcDisallowPrivateAddresses": true // default false
 }
 ```
