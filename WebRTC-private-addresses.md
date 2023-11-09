@@ -6,14 +6,14 @@ Disallowing private addresses might prevent direct connections between peers usi
 
 The default setting is true (meaning to disallow direct connections between peers using IPv4 addresses on your local network)
 
-For client configuration:
+Streamr SDK configuration:
 ```
 "network": {
     "webrtcDisallowPrivateAddresses": true
 }
 ```
 
-For broker configuration:
+Streamr node configuration:
 ```
 "client": {
     ...
