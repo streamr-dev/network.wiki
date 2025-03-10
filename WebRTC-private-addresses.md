@@ -4,12 +4,12 @@ This behaviour can trigger false-positives for port scanning detection on some w
 
 Disallowing private addresses might prevent direct connections between peers using IPv4 addresses on your local network.
 
-The default setting is true (meaning to disallow direct connections between peers using IPv4 addresses on your local network)
+The default setting is false (meaning to disallow direct connections between peers using IPv4 addresses on your local network)
 
 Streamr SDK configuration:
 ```
 "network": {
-    "webrtcDisallowPrivateAddresses": true
+    "webrtcAllowPrivateAddresses": true
 }
 ```
 
@@ -18,7 +18,7 @@ Streamr node configuration:
 "client": {
     ...
     "network": {
-         "webrtcDisallowPrivateAddresses": true
+         "webrtcAllowPrivateAddresses": true
     }
 }
 
