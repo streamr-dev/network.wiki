@@ -9,7 +9,9 @@ The default setting is false (meaning to disallow direct connections between pee
 Streamr SDK configuration:
 ```
 "network": {
-    "webrtcAllowPrivateAddresses": true
+    "controlLayer": {
+        "webrtcAllowPrivateAddresses": true
+    }
 }
 ```
 
@@ -18,7 +20,9 @@ Streamr node configuration:
 "client": {
     ...
     "network": {
-         "webrtcAllowPrivateAddresses": true
+        "controlLayer": {
+            "webrtcAllowPrivateAddresses": true
+        }
     }
 }
 
